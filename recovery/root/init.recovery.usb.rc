@@ -15,8 +15,6 @@ on fs && property:sys.usb.configfs=1
     mkdir /dev/usb-ffs 0770 shell system
 
 on fs
-    # Update touchpanel firmware in case we ship newer firmware in /odm
-    write /proc/touchpanel/tp_fw_update 0
 	# Enable OTG by default
 	write /sys/class/power_supply/usb/otg_switch 1
 
